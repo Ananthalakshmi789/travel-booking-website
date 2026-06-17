@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+<title>Travel Booking Website</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+<h1>Travel Booking Website</h1>
+<p>Book your journey easily</p>
+</header>
+
+<div class="container">
+
+<h2>Search Tickets</h2>
+
+<form onsubmit="searchTickets(event)">
+
+<input type="text" id="from" placeholder="From" required>
+<input type="text" id="to" placeholder="To" required>
+<input type="date" id="date" required>
+
+<select id="type">
+<option>Bus</option>
+<option>Train</option>
+<option>Flight</option>
+</select>
+
+<button type="submit">Search</button>
+
+</form>
+
+<div id="result"></div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
